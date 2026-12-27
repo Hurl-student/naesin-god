@@ -1,0 +1,9 @@
+/* 업그레이드 화면 */
+.route .rw{width:100%}.route .no{font-style:normal;flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#e9edf3;color:#0a0b0d;font-weight:700;font-size:14px}
+.ex{margin-top:10px;padding-top:10px;border-top:1px solid #8884;white-space:pre-wrap;line-height:1.7}
+.shell{padding-bottom:130px}
+:focus-visible{outline:3px solid #9ec5ff;outline-offset:2px}
+@media(min-width:1000px){.shell:not(.paper){max-width:1040px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+/* 넓은 화면에서는 메뉴를 왼쪽에 세워 본문을 가리지 않는다 */
+@media(min-width:1240px){nav,nav:where(*){left:10px;top:50%;bottom:auto;transform:translateY(-50%);flex-direction:column;padding:8px 6px}nav button{width:72px}.shell:not(.paper){max-width:1020px}}
